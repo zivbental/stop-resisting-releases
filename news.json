@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "posts": [
+    {
+      "id": "afternoon-patrol",
+      "date": "2026-12-30",
+      "category": "Dev log",
+      "art": "morning",
+      "title": "Afternoon patrols in the city",
+      "body": "Day shifts can now start at 3 p.m. Watch the light move down the buildings as the afternoon gives way to dusk.\n\nLeave the time of day on its default setting for a one-in-three chance of an afternoon start. A clear sky is the most likely forecast, but heat haze and cloud cover can change the view from the precinct."
+    },
+    {
+      "id": "first-assignment",
+      "date": "2026-12-30",
+      "category": "Guide",
+      "art": "alley",
+      "title": "Your first assignment",
+      "body": "Check your phone before signing in at Precinct 04. The Watch Commander has a job for you.\n\nIn solo career, open Missions and accept First response. Pick up your gear at the locker, stop by the weapon bench and check the duty board before heading out. Your phone keeps track of which step comes next.\n\nOn an Outlaw night, look for a message from Sully. His first job takes you to the delivery door behind Quick-N-Rob. Take a photo and send it through the message thread."
+    },
+    {
+      "id": "community",
+      "date": "2026-12-29",
+      "category": "Community",
+      "art": "motel",
+      "title": "Share a story from your shift",
+      "body": "What happened on your last call? If you’re in our Discord, tell the community where it happened, who was with you and what caught you off guard.\n\nFor a bug report, include your game version and the steps that led up to it. Open Support in the launcher to preview a local report. Check it before sharing. Nothing is sent automatically."
+    },
+    {
+      "id": "replacement",
+      "date": "2026-12-29",
+      "category": "Update",
+      "art": "store",
+      "title": "A spare cruiser on the radio",
+      "body": "A damaged car doesn’t have to end your patrol. You can call another officer to bring a replacement.\n\nHold X and select Replacement cruiser on the radio wheel. Wait for the driver to get out and dispatch to confirm the handover. Press F at the driver’s door. You and your partner can share the new car."
+    }
+  ]
+}
